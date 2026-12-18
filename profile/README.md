@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" alt="Escarp. Every documentable subject has a place." width="100%">
-  </picture>
+  <img src="assets/banner-light.svg#gh-light-mode-only" alt="Escarp. Every documentable subject has a place." width="100%">
+  <img src="assets/banner-dark.svg#gh-dark-mode-only" alt="Escarp. Every documentable subject has a place." width="100%">
 </p>
 
 Escarp is an independent, open-source encyclopedia built around
