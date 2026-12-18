@@ -49,15 +49,15 @@ switch to a plain reader view.
   depend on services operated by the Escarp project.
 - **Open to developers.** One documented API serves the Escarp web
   application and third-party clients alike.
-- **Independent.** Developed in Germany and intended to run on European
-  infrastructure.
+- **European infrastructure.** Running Escarp on European infrastructure is a
+  goal of the project; no public instance exists yet.
 
 ### Repositories
 
 - [**escarp**](https://github.com/escarphq/escarp): the platform, with the
   API, the web application and the document model.
-- [**.github**](https://github.com/escarphq/.github): this profile and shared
-  community files.
+- [**.github**](https://github.com/escarphq/.github): this organization
+  profile.
 
 ### Get involved
 
