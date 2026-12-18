@@ -1,0 +1,17 @@
+name: Documentation
+description: Report missing, outdated or unclear documentation.
+labels: ["type: documentation", "status: needs triage"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      description: File or link, for example README.md or escarp_docs/openapi.yaml.
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should change
+    validations:
+      required: true
