@@ -21,12 +21,15 @@ public recognition are not requirements.
 
 ### What we are building
 
-| Project | Purpose | Status |
-| --- | --- | --- |
-| **Escarp** | The encyclopedia: articles with an immutable revision history, accounts, a reader and a public API. | In development |
-| **Escarp Studio** | The article editor, with a simple mode for text and sources and a canvas mode for free, responsive layouts. | In design |
-| **Escarp Console** | The workspace for moderation and instance administration, built on server-defined roles, permissions and an audit log. | Planned |
-| **Developer platform** | Application registration, scoped bot credentials, OAuth2, webhooks and WebSocket events for bots, clients and integrations. | Planned |
+- **Escarp** (in development): the encyclopedia, with articles, an immutable
+  revision history, accounts, a reader and a public API.
+- **Escarp Studio** (in design): the article editor, with a simple mode for
+  text and sources and a canvas mode for free, responsive layouts.
+- **Escarp Console** (planned): the workspace for moderation and instance
+  administration, built on server-defined roles, permissions and an audit log.
+- **Developer platform** (planned): application registration, scoped bot
+  credentials, OAuth2, webhooks and WebSocket events for bots, clients and
+  integrations.
 
 Articles are stored in an open, versioned document format that keeps content
 separate from design. Authors can shape how an article looks, while its
@@ -38,7 +41,8 @@ switch to a plain reader view.
 - **Free software.** Licensed under AGPL-3.0, with encyclopedia content
   intended to be published under CC BY-SA 4.0.
 - **Transparent.** Edits are published immediately and stay traceable in the
-  revision history. Moderation and administration are auditable.
+  revision history. Administrative changes are recorded in an audit log, and
+  moderation will follow the same rule.
 - **Private.** No advertising, no mandatory telemetry and no account required
   for reading.
 - **Self-hostable.** A small installation runs on a single server and does not
