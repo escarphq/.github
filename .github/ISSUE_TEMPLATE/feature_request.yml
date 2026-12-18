@@ -1,0 +1,49 @@
+name: Feature request
+description: Suggest new functionality or a change to existing behavior.
+labels: ["type: feature", "status: needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Ideas that still need discussion fit better in
+        [Discussions](https://github.com/escarphq/escarp/discussions).
+        Open an issue once the problem and the direction are clear.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do, and what stops you today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How should Escarp behave instead?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Other approaches you considered.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - API
+        - Web application
+        - Document model
+        - Reader
+        - Studio
+        - Accounts
+        - Articles
+        - Permissions
+        - Media
+        - Console
+        - Search
+        - Developer platform
+        - Design
+        - Infrastructure
+        - Not sure

@@ -1,0 +1,65 @@
+name: Bug report
+description: Report something that does not work as intended.
+labels: ["type: bug", "status: needs triage"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Report security vulnerabilities privately as described in the
+        [security policy](https://github.com/escarphq/escarp/security/policy),
+        not in a public issue.
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened
+      description: Describe the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - API
+        - Web application
+        - Document model
+        - Reader
+        - Studio
+        - Accounts
+        - Articles
+        - Permissions
+        - Media
+        - Console
+        - Search
+        - Developer platform
+        - Design
+        - Infrastructure
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Commit
+      description: Escarp has no releases yet. Name the commit you tested.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, browser, and whether you use Docker Compose or the native setup.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Remove passwords, tokens and personal data first.
+      render: text
