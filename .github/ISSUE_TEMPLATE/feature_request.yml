@@ -6,7 +6,7 @@ body:
     attributes:
       value: >
         Ideas that still need discussion fit better in
-        [Discussions](https://github.com/escarphq/escarp/discussions).
+        [Discussions](https://github.com/rhemonhq/rhemon/discussions).
         Open an issue once the problem and the direction are clear.
   - type: textarea
     id: problem
@@ -19,7 +19,7 @@ body:
     id: proposal
     attributes:
       label: Proposal
-      description: How should Escarp behave instead?
+      description: How should Rhemon behave instead?
     validations:
       required: true
   - type: textarea
