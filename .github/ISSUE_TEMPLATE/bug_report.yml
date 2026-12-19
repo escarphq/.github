@@ -6,7 +6,7 @@ body:
     attributes:
       value: >
         Report security vulnerabilities privately as described in the
-        [security policy](https://github.com/escarphq/escarp/security/policy),
+        [security policy](https://github.com/rhemonhq/rhemon/security/policy),
         not in a public issue.
   - type: textarea
     id: description
@@ -51,7 +51,7 @@ body:
     id: commit
     attributes:
       label: Commit
-      description: Escarp has no releases yet. Name the commit you tested.
+      description: Rhemon has no releases yet. Name the commit you tested.
   - type: textarea
     id: environment
     attributes:
